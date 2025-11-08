@@ -71,17 +71,13 @@ digitalWrite(r4,HIGH);
 
 delay(3000);
 
-//digitalWrite(r1,LOW);
-//digitalWrite(r2,LOW);
 digitalWrite(r3,LOW);
 digitalWrite(r4,LOW);
 digitalWrite(o1,LOW);
 digitalWrite(o2,LOW);
 digitalWrite(o3,LOW);
-//digitalWrite(o4,LOW);
 digitalWrite(g1,LOW);
 digitalWrite(g2,LOW);
-//digitalWrite(g3,LOW);
 digitalWrite(g4,LOW);
 
 digitalWrite(r1,HIGH);
@@ -92,17 +88,13 @@ digitalWrite(o4,HIGH);
 delay(3000);
 
 digitalWrite(r1,LOW);
-//digitalWrite(r2,LOW);
-//digitalWrite(r3,LOW);
 digitalWrite(r4,LOW);
-//digitalWrite(o1,LOW);
 digitalWrite(o2,LOW);
 digitalWrite(o3,LOW);
 digitalWrite(o4,LOW);
 digitalWrite(g1,LOW);
 digitalWrite(g2,LOW);
 digitalWrite(g3,LOW);
-//digitalWrite(g4,LOW);
 
 digitalWrite(o1,HIGH);
 digitalWrite(r2,HIGH);
